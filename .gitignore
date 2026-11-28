@@ -1,0 +1,16 @@
+vision/.venv/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.vscode/
+.idea/
+.env
+.env.*
+!.env.example
+build/
+install/
+log/
+**/build/
+**/install/
+**/log/
+vision/kernel.errors.txt

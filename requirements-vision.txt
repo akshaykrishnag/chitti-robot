@@ -1,0 +1,3 @@
+# Laptop vision scripts; install into vision/.venv.
+ultralytics
+opencv-python
