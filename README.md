@@ -4,7 +4,7 @@ Chitti is a four-wheel mobile robot built around a Raspberry Pi 5, Pico, USB cam
 
 **New reader:** Start with [PROJECT_STATUS.md](PROJECT_STATUS.md) for what exists and what still needs testing. Then read [INSTALL.md](INSTALL.md), [HARDWARE.md](HARDWARE.md), [SAFETY.md](SAFETY.md), and [docs/ROS_INTERFACES.md](docs/ROS_INTERFACES.md). Clone with `git clone https://github.com/akshaykrishnag/chitti-robot.git` after access is granted. A ZIP extraction contains the source but no Git history.
 
-The repository is intended to be private, but GitHub currently exposes the earlier snapshot publicly. This checkpoint will not be pushed until visibility is corrected and verified.
+The repository is private. GitHub returned 404 to an unsigned request while authenticated Git access confirmed the repository exists before this checkpoint was published.
 
 ## Source map
 
