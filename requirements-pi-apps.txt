@@ -1,0 +1,8 @@
+# Ordinary Python dependencies imported by Step 31 Pi scripts.
+# ROS 2 Jazzy, HailoRT/hailo_platform, CvBridge, Piper, eSpeak NG and
+# PipeWire are system/vendor components; see INSTALL.md.
+google-genai
+numpy
+opencv-python
+supervision
+pyserial
